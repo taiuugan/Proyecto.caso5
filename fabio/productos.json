@@ -1,0 +1,135 @@
+{
+"categorias":[
+{"codigo":"01",
+"nombre":"Gaseosas"
+},
+{"codigo":"02",
+"nombre":"Vinos"
+},
+{"codigo":"03",
+"nombre":"Galletitas"
+}
+],
+
+"productos":[
+{ "codigo":"1",
+"nombre":"Coca Cola 2L ",
+"precio": 4500,
+"stockMax":100,
+"stockMin":10,
+"categoria":"01"
+},
+
+{ "codigo":"2",
+"nombre":"Sprite 2L",
+"precio":4300,
+"stockMax":80,
+"stockMin":10,
+"categoria":"01"
+},
+
+{ "codigo":"3",
+"nombre":"Fanta 2L",
+"precio":4000,
+"stockMax":70,
+"stockMin":15,
+"categoria":"01"
+},
+
+{ "codigo":"4",
+"nombre":"Pepsi 2L",
+"precio":3700,
+"stockMax":90,
+"stockMin":20,
+"categoria":"01"
+},
+
+{ "codigo":"5",
+"nombre":"Manaos Cola 2L",
+"precio":1500,
+"stockMax":60,
+"stockMin":10,
+"categoria":"01"
+},
+
+
+{ "codigo":"6",
+"nombre":"Vino Malbec",
+"precio":7500,
+"stockMax":50,
+"stockMin":5,
+"categoria":"02"
+},
+
+{ "codigo":"7",
+"nombre":"Vino Cabernet",
+"precio":10000,
+"stockMax":40,
+"stockMin":5,
+"categoria":"02"
+},
+
+{ "codigo":"8",
+"nombre":"Vino Merlot",
+"precio":13500,
+"stockMax":30,
+"stockMin":5,
+"categoria":"02"
+},
+
+{ "codigo":"9",
+"nombre":"Vino Blanco",
+"precio":"12300",
+"stockMax":35,
+"stockMin":5,
+"categoria":"02"
+},
+
+{ "codigo":"10",
+"nombre":"Vino Chardonnay",
+"precio":22500,
+"stockMax":25,
+"stockMin":3,
+"categoria":"02"
+},
+{ "codigo":"11",
+"nombre":"Don Satur Bizcochitos Salados Clásicos",
+"precio":1200,
+"stockMax":50,
+"stockMin":10,
+"categoria":"03"
+},
+
+{ "codigo":"12",
+"nombre":"Don Satur Bizcochitos Dulces",
+"precio":1300,
+"stockMax":45,
+"stockMin":10,
+"categoria":"03"
+},
+
+{ "codigo":"13",
+"nombre":"Don Satur Bizcochitos de Grasa",
+"precio":1400,
+"stockMax":40,
+"stockMin":8,
+"categoria":"03"
+},
+
+{ "codigo":"14",
+"nombre":"Don Satur Bizcochitos Integrales",
+"precio":1500,
+"stockMax":35,
+"stockMin":8,
+"categoria":"03"
+},
+
+{ "codigo":"15",
+"nombre":"Don Satur Bizcochitos Sabor Queso",
+"precio":1600,
+"stockMax":30,
+"stockMin":5,
+"categoria":"03"
+}
+]
+}

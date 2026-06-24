@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bodega</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1> Sistema de Bodega </h1>
+
+
+         <h2>Productos</h2>
+         <input id="codigo" placeholder="Código producto">
+         <input id="nombre" placeholder="Nombre">
+         <input id="precio" placeholder="Precio">
+         <input id="stockMax" placeholder="Stock máximo">
+         <input id="stockMin" placeholder="Stock mínimo">
+         
+         <button onclick="agregar()">Insertar</button>
+         <button onclick="buscar()">Buscar</button>
+         <button onclick="editar()">Editar</button>
+         <button onclick="eliminar()">Eliminar</button>
+         <button onclick="mostrar()">Mostrar</button>
+         
+         <div id="ProductosLista"></div>
+         <h2>Proveedores</h2>
+         <div class="tarjetas">
+            <div class="ProvCat">
+                <h3>Proveedor 1</h3>
+                <p>Código: 01</p>
+                <p>Razón social: Coca Cola</p>
+                <p>Dirección: Av. Corrientes 1390 </p>
+                <p>Teléfono: 1158782230</p>
+                <p>Email: cocacola@gmail.com</p>
+                    </div>
+                    <div class="ProvCat">
+                        <h3>Proveedor 2</h3>
+                        <p>Código: 02</p>
+                        <p>Razón social: Bodega Vinos</p>
+                        <p>Dirección: Av. Guemes 1203</p>
+                        <p>Teléfono: 11235478890</p>
+                        <p>Email: vinos@gmail.com</p>
+                    </div>
+                    <div class="ProvCat">
+                <h3>Proveedor 3</h3>
+                <p>Código: 03</p>
+                <p>Razón social: Don Oscar Satur</p>
+                <p>Dirección: Av. La Plata 2879</p>
+                <p>Teléfono: 1123330230</p>
+                <p>Email: oscar@gmail.com</p>
+                    </div>
+                </div>
+                <h2>Categorías</h2>
+                <div class="tarjetas">
+                    <div class="ProvCat">
+                        <h3>Categoría 1</h3>
+                        <p>Código: 01</p>
+                        <p>Nombre: Gaseosas</p>
+                    </div>
+                    <div class="ProvCat">
+                        <h3>Categoría 2</h3>
+                        <p>Código: 02</p>
+                        <p>Nombre: Vinos</p>
+                    </div>
+                    <div class="ProvCat">
+                        <h3>Categoría 3</h3>
+                        <p>Código: 03</p>
+                        <p>Nombre: Galletitas</p>
+                    </div>
+                </div>
+            </div>
+            <script src="script.js"></script>
+        </body>
+        </html>
